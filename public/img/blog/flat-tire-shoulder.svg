@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480" role="img" aria-label="A sedan with a flat rear tire pulled well off a freeway shoulder at dusk, hazard lights on, while a roadside truck with amber lights parks behind it">
+<title>A sedan with a flat rear tire pulled well off a freeway shoulder at dusk, hazard lights on, while a roadside truck with amber lights parks behind it</title>
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d0f12"/><stop offset=".7" stop-color="#2a1a12"/><stop offset="1" stop-color="#3a2216"/></linearGradient>
+<radialGradient id="amberGlow"><stop offset="0" stop-color="#ffb03a" stop-opacity=".65"/><stop offset="1" stop-color="#ffb03a" stop-opacity="0"/></radialGradient>
+<radialGradient id="flare"><stop offset="0" stop-color="#ff6b2c" stop-opacity=".8"/><stop offset="1" stop-color="#ff6b2c" stop-opacity="0"/></radialGradient>
+<radialGradient id="sun"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".6"/><stop offset="1" stop-color="#ffcf8a" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1200" height="480" fill="url(#sky)"/>
+<circle cx="980" cy="270" r="170" fill="url(#sun)"/>
+<path d="M0 290 L220 276 L420 284 L640 270 L880 282 L1200 272 L1200 320 L0 320 Z" fill="#1b1f24"/>
+<rect x="0" y="318" width="1200" height="162" fill="#16181c"/>
+<rect x="0" y="318" width="1200" height="4" fill="#4a5048"/>
+<g fill="#eceeea" opacity=".55"><rect x="40" y="398" width="90" height="5"/><rect x="250" y="398" width="90" height="5"/><rect x="460" y="398" width="90" height="5"/><rect x="670" y="398" width="90" height="5"/><rect x="880" y="398" width="90" height="5"/><rect x="1090" y="398" width="90" height="5"/></g>
+<rect x="0" y="358" width="1200" height="3" fill="#ffcf8a" opacity=".7"/>
+<!-- truck -->
+<g>
+<circle cx="250" cy="236" r="60" fill="url(#amberGlow)"/>
+<rect x="150" y="250" width="250" height="64" rx="6" fill="#2b3036"/>
+<path d="M150 250 L150 214 Q150 200 164 200 L232 200 L262 250 Z" fill="#33393f"/>
+<rect x="168" y="210" width="56" height="30" rx="3" fill="#1b1f24"/>
+<rect x="196" y="194" width="44" height="8" rx="3" fill="#ffb03a"/>
+<rect x="270" y="236" width="128" height="14" fill="#4a5048"/>
+<circle cx="200" cy="318" r="22" fill="#0d0f12" stroke="#4a5048" stroke-width="5"/>
+<circle cx="350" cy="318" r="22" fill="#0d0f12" stroke="#4a5048" stroke-width="5"/>
+</g>
+<!-- car -->
+<g>
+<path d="M560 300 L580 256 Q592 238 620 236 L770 236 Q800 238 818 256 L860 270 Q884 276 884 296 L884 306 L560 306 Z" fill="#3a4047"/>
+<path d="M600 258 L620 244 L700 244 L700 264 L596 264 Z" fill="#1b1f24"/>
+<path d="M712 244 L772 244 L800 264 L712 264 Z" fill="#1b1f24"/>
+<circle cx="566" cy="284" r="30" fill="url(#flare)"/>
+<rect x="558" y="276" width="12" height="10" rx="2" fill="#ff6b2c"/>
+<circle cx="878" cy="284" r="22" fill="url(#amberGlow)"/>
+<!-- flat rear tire -->
+<path d="M590 322 Q590 296 622 296 Q654 296 654 322 Z" fill="#0d0f12" stroke="#4a5048" stroke-width="5"/>
+<ellipse cx="622" cy="324" rx="38" ry="6" fill="#0d0f12"/>
+<circle cx="800" cy="312" r="24" fill="#0d0f12" stroke="#4a5048" stroke-width="5"/>
+</g>
+<!-- passing traffic lights -->
+<g opacity=".8"><circle cx="1040" cy="430" r="5" fill="#ffcf8a"/><circle cx="1064" cy="430" r="5" fill="#ffcf8a"/><circle cx="90" cy="444" r="5" fill="#ff6b2c"/><circle cx="112" cy="444" r="5" fill="#ff6b2c"/></g>
+</svg>

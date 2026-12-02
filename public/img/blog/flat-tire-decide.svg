@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="Decision chart for a flat tire: on a quiet street or lot with a working spare and tools, change it yourself; if the flat faces traffic or the shoulder is narrow, stay in the car and call for a tire change; if the sidewall is torn, the wheel is bent or there is no spare, call for a tow">
+<title>Decision chart for a flat tire: change it yourself, call for a tire change, or call for a tow</title>
+<defs>
+<marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ff6b2c"/></marker>
+</defs>
+<rect width="1200" height="600" fill="#121417"/>
+<g font-family="'Overpass','Arial Narrow',Arial,Helvetica,sans-serif">
+<rect x="380" y="30" width="440" height="84" rx="10" fill="#1f2328" stroke="#ff6b2c" stroke-width="3"/>
+<text x="600" y="66" text-anchor="middle" font-weight="800" font-size="22" fill="#eceeea">Flat tire. Where are you?</text>
+<text x="600" y="94" text-anchor="middle" font-size="16" fill="#a6aca5">Get the car fully off the lane first</text>
+<path d="M480 114 L230 200" stroke="#ff6b2c" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M600 114 L600 200" stroke="#ff6b2c" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M720 114 L970 200" stroke="#ff6b2c" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+<rect x="50" y="210" width="340" height="150" rx="10" fill="#1f2328" stroke="#4a5048" stroke-width="2"/>
+<text x="220" y="250" text-anchor="middle" font-weight="800" font-size="19" fill="#eceeea">Quiet street or lot</text>
+<text x="220" y="282" text-anchor="middle" font-size="16" fill="#a6aca5">Flat side away from traffic</text>
+<text x="220" y="306" text-anchor="middle" font-size="16" fill="#a6aca5">Firm, level ground</text>
+<text x="220" y="330" text-anchor="middle" font-size="16" fill="#a6aca5">Working spare and jack</text>
+
+<rect x="430" y="210" width="340" height="150" rx="10" fill="#1f2328" stroke="#4a5048" stroke-width="2"/>
+<text x="600" y="250" text-anchor="middle" font-weight="800" font-size="19" fill="#eceeea">Freeway shoulder</text>
+<text x="600" y="282" text-anchor="middle" font-size="16" fill="#a6aca5">Flat faces traffic</text>
+<text x="600" y="306" text-anchor="middle" font-size="16" fill="#a6aca5">Narrow shoulder</text>
+<text x="600" y="330" text-anchor="middle" font-size="16" fill="#a6aca5">Dark or foggy</text>
+
+<rect x="810" y="210" width="340" height="150" rx="10" fill="#1f2328" stroke="#4a5048" stroke-width="2"/>
+<text x="980" y="250" text-anchor="middle" font-weight="800" font-size="19" fill="#eceeea">Spare will not help</text>
+<text x="980" y="282" text-anchor="middle" font-size="16" fill="#a6aca5">No spare, or spare is flat</text>
+<text x="980" y="306" text-anchor="middle" font-size="16" fill="#a6aca5">Torn sidewall or blowout</text>
+<text x="980" y="330" text-anchor="middle" font-size="16" fill="#a6aca5">Bent wheel</text>
+
+<path d="M220 360 L220 430" stroke="#ff6b2c" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M600 360 L600 430" stroke="#ff6b2c" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+<path d="M980 360 L980 430" stroke="#ff6b2c" stroke-width="3" fill="none" marker-end="url(#arr)"/>
+
+<rect x="50" y="440" width="340" height="110" rx="10" fill="#1f2328" stroke="#a6aca5" stroke-width="2"/>
+<text x="220" y="486" text-anchor="middle" font-weight="800" font-size="21" fill="#eceeea">Change it yourself</text>
+<text x="220" y="516" text-anchor="middle" font-size="16" fill="#a6aca5">About 20 minutes</text>
+
+<rect x="430" y="440" width="340" height="110" rx="10" fill="#1f2328" stroke="#ff6b2c" stroke-width="3"/>
+<text x="600" y="486" text-anchor="middle" font-weight="800" font-size="21" fill="#eceeea">Stay inside, call</text>
+<text x="600" y="516" text-anchor="middle" font-size="16" fill="#ffcf8a">Roadside tire change</text>
+
+<rect x="810" y="440" width="340" height="110" rx="10" fill="#1f2328" stroke="#ff6b2c" stroke-width="3"/>
+<text x="980" y="486" text-anchor="middle" font-weight="800" font-size="21" fill="#eceeea">Call for a tow</text>
+<text x="980" y="516" text-anchor="middle" font-size="16" fill="#ffcf8a">Flatbed to a tire shop</text>
+</g>
+</svg>
