@@ -1,0 +1,68 @@
+---
+// Cloudflare Pages serves dist/404.html with a real 404 status for any address
+// that does not exist. Without this file it answers with the homepage and a 200,
+// which Google treats as a soft 404 or a duplicate of the homepage.
+import Base from '../layouts/Base.astro';
+import { sentences } from '../lib/text';
+import { SITE } from '../config/site';
+import { SERVICES } from '../data/services';
+import { AREAS } from '../data/cities';
+
+// Six fills every row at one, two and three columns.
+const topServices = SERVICES.slice(0, 6);
+---
+
+<Base title={`Page Not Found | ${SITE.brand}`} description="That page does not exist. Call San Joaquin Towing day or night for a tow in San Joaquin County, or pick a service below." noindex>
+  <section class="s-ink">
+    <div class="wrap">
+      <p class="eyebrow">Error 404</p>
+      <h1>That page isn’t here</h1>
+      <div class="nf-copy">
+        <p>The link may be old or mistyped.</p>
+        <p>If you need a tow, call us right now.</p>
+      </div>
+      <div class="nf-actions">
+        <a class="btn-call" href={`tel:${SITE.phone}`}>Call {SITE.phoneDisplay}</a>
+        <a class="btn-ghost" href="/">Go to the homepage</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="s-paper">
+    <div class="wrap">
+      <p class="eyebrow">Services</p>
+      <h2>Pick the help you need</h2>
+      <div class="grid c3" style="margin-top:2rem;">
+        {topServices.map((s) => (
+          <a class="card" href={`/services/${s.slug}/`}>
+            <span class="go" aria-hidden="true">→</span>
+            <h3>{s.name}</h3><p>{sentences(s.short).map((x) => <span class="sent">{x}</span>)}</p>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="s-ink">
+    <div class="wrap">
+      <p class="eyebrow">Service area</p>
+      <h2>Find your town</h2>
+      <div class="nf-areas">
+        {AREAS.map((a) => <a href={`/areas/${a.slug}/`}>{a.name}</a>)}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .nf-copy { max-width: 38em; margin-top: 1.1rem; }
+  .nf-copy p + p { margin-top: 0.5rem; }
+  .nf-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 1.4rem; margin-top: 1.8rem; }
+  .nf-actions :global(.btn-call), .nf-actions :global(.btn-ghost) { margin: 0; }
+  .nf-areas { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.5rem; }
+  .nf-areas a {
+    padding: 0.45rem 1.1rem; border: 1px solid var(--ink-line); border-radius: 999px;
+    color: inherit; text-decoration: none; font-weight: 600; font-size: 0.94rem; white-space: nowrap;
+  }
+  .nf-areas a:hover { border-color: var(--accent); }
+</style>

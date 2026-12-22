@@ -7,8 +7,9 @@ interface Props {
   description: string;
   path?: string;
   ogType?: string;
+  noindex?: boolean; // for the 404 page: keep it out of search, no canonical
 }
-const { title, description, path = '/', ogType = 'website' } = Astro.props;
+const { title, description, path = '/', ogType = 'website', noindex = false } = Astro.props;
 const canonical = new URL(path, SITE.url).href;
 const ogImage = new URL('/og-image.png', SITE.url).href;
 
@@ -62,7 +63,7 @@ const navLinks = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
 
     <meta property="og:site_name" content={SITE.brand} />
     <meta property="og:type" content={ogType} />

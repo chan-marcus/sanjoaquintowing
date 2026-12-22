@@ -1,0 +1,12 @@
+# Common guesses at an address, sent to the page people meant.
+/sitemap.xml     /sitemap-index.xml  301
+/services        /#services  302
+/services/       /#services  302
+/areas           /#areas  302
+/areas/          /#areas  302
+/contact-us      /contact/  301
+/contact-us/     /contact/  301
+/quote           /contact/  301
+/quote/          /contact/  301
+/get-a-quote     /contact/  301
+/get-a-quote/    /contact/  301
