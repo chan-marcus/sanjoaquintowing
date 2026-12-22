@@ -16,7 +16,8 @@ export const NAMES = [
   'Stockton Arena', 'Banner Island Ballpark', 'Great Wolf Lodge', 'Bass Pro Shops',
   'Bass Pro', 'Grape Festival', 'Lodi Lake', 'Altamont Pass', 'Hutchins Street Square',
   'Weberstown Mall', 'Sherwood Mall', 'Mokelumne River', 'Google Maps',
-  'Big League Dreams', 'Freeway Service Patrol', 'Class 8', 'Class A', 'Class C'
+  'Big League Dreams', 'Freeway Service Patrol', 'Class 8', 'Class A', 'Class C',
+  'Vehicle Code', 'Class 2', 'Class 3', 'Class 4', 'Class 5'
 ];
 
 const STREET = '(?:Road|Lane|Avenue|Boulevard|Street|Parkway|Way|Drive|Freeway|Bypass)';
