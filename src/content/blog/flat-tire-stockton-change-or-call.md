@@ -2,6 +2,7 @@
 title: "Flat Tire in Stockton: Change It or Call"
 description: "Got a flat on I-5, Highway 99 or a Stockton side street? How to decide whether to change it yourself, why many new cars have no spare, and when you need a tow."
 date: 2026-12-02
+category: "Roadside Help"
 hero: "/img/blog/flat-tire-shoulder.svg"
 heroAlt: "A sedan with a flat rear tire pulled well off a freeway shoulder at dusk, hazard lights on, while a roadside truck with amber lights parks behind it"
 services: ["tire-change", "emergency-towing", "flatbed-towing"]

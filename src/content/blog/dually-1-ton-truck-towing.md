@@ -2,6 +2,7 @@
 title: "1 Ton and Dually Towing: What You Need"
 description: "A 1 ton or 1 1/2 ton truck is too heavy for many tow trucks. How to find your weight rating, why duals change the hookup, and what to tell dispatch."
 date: 2026-12-21
+category: "EVs and Big Trucks"
 hero: "/img/blog/dually-tow-weight.svg"
 heroAlt: "Three things that decide which tow truck a 1 ton or dually pickup needs: the weight rating on the driver's door label, the width across the dual rear wheels, and the load, including tools, a service body or a trailer"
 services: ["heavy-duty-towing", "flatbed-towing", "winch-out"]

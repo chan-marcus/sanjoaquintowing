@@ -2,6 +2,7 @@
 title: "Car Overheating on Highway 99? Do This"
 description: "Temperature gauge climbing on Highway 99, I-5 or the Altamont? What to do right now, what never to do, and when it is safe to drive versus time for a tow."
 date: 2026-10-20
+category: "Breakdowns and Crashes"
 hero: "/img/blog/overheating-99.svg"
 heroAlt: "A car pulled onto the shoulder of Highway 99 near Stockton on a hot afternoon with steam rising from under the hood and a temperature gauge in the red"
 services: ["emergency-towing", "flatbed-towing", "long-distance-towing"]

@@ -2,6 +2,7 @@
 title: "Are Tow Yards Open on Weekends?"
 description: "Need your car back on a Saturday or Sunday? When California tow yards have to be open, what a gate fee is, how storage is counted, and who to call first."
 date: 2026-12-21
+category: "Tow Costs and Yards"
 hero: "/img/blog/tow-yard-hours.svg"
 heroAlt: "When you can get a car out of a tow yard: Monday to Friday from 8 to 5 the yard has to be open and there is no gate fee; nights and weekends are by phone and a gate fee may apply; and a police tow may need a release from the agency before the yard can hand over the car"
 services: ["tow-yard-transfer", "flatbed-towing", "jump-start"]

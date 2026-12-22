@@ -2,6 +2,7 @@
 title: "Accident on I-5 in Stockton? What to Do"
 description: "What to do after a car accident on I-5, Highway 99 or a Stockton street: staying safe, what to photograph, the police report and getting your car towed."
 date: 2026-10-20
+category: "Breakdowns and Crashes"
 hero: "/img/blog/accident-i5-scene.svg"
 heroAlt: "Two cars stopped on the right shoulder of I-5 near Stockton after a collision, with hazard lights on, a patrol car behind them and a flatbed tow truck approaching"
 services: ["accident-recovery", "flatbed-towing", "tow-yard-transfer"]

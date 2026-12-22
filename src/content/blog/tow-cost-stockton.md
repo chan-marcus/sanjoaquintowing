@@ -2,6 +2,7 @@
 title: "How Much Does a Tow Cost in Stockton?"
 description: "What goes into a tow price in Stockton and San Joaquin County, what pushes it up, and the questions to ask before you agree to anything."
 date: 2026-10-08
+category: "Tow Costs and Yards"
 hero: "/img/blog/tow-cost-anatomy.svg"
 heroAlt: "Diagram of a tow price built from a hook-up fee, plus loaded mileage, plus extras such as winching or after-hours work, adding up to the quote you get before dispatch"
 ---

@@ -2,6 +2,7 @@
 title: "Locked Your Keys in the Car in Stockton?"
 description: "Keys locked inside, or a child or pet in the car? What to check first, why a coat hanger is a bad idea, and how a lockout gets you in without damage."
 date: 2026-12-02
+category: "Roadside Help"
 hero: "/img/blog/lockout-checks.svg"
 heroAlt: "Checklist for keys locked in a car: if a child or pet is inside, call 911 now; otherwise check every door and the trunk, a spare key and your car's phone app; if it is still locked, a lockout service opens it without damage"
 services: ["lockout-service", "emergency-towing", "jump-start"]

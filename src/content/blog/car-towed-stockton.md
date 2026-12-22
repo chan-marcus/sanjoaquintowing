@@ -2,6 +2,7 @@
 title: "Car Towed in Stockton? Getting It Back"
 description: "Your car is gone from where you parked it in Stockton. How to find out who towed it, what you need to get it released, and how to keep storage fees down."
 date: 2026-10-08
+category: "Tow Costs and Yards"
 hero: "/img/blog/tow-yard.svg"
 heroAlt: "A fenced vehicle storage yard at night with parked cars and a sign listing what you need to release a vehicle: ID, registration and payment"
 ---

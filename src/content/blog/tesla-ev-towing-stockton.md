@@ -2,6 +2,7 @@
 title: "Towing a Tesla or EV in Stockton"
 description: "How to tow a Tesla or other electric car the right way: why it needs a flatbed, how to put it in transport mode, and what to do if the screen is dead."
 date: 2026-10-20
+category: "EVs and Big Trucks"
 hero: "/img/blog/ev-flatbed.svg"
 heroAlt: "An electric car loaded on a flatbed tow truck with all four wheels on the deck, parked under a sodium streetlight in Stockton at night"
 services: ["flatbed-towing", "long-distance-towing", "emergency-towing"]

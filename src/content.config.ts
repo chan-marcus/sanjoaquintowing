@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { CATEGORIES } from './data/blog';
 
 const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
@@ -7,6 +8,8 @@ const blog = defineCollection({
     title: z.string(),
     description: z.string(),
     date: z.coerce.date(),
+    // Topic on the blog page (src/data/blog.ts).
+    category: z.enum(CATEGORIES),
     updated: z.coerce.date().optional(),
     hero: z.string().optional(),
     heroAlt: z.string().optional(),

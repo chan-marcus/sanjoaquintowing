@@ -1,7 +1,8 @@
 ---
 title: "Car Stuck in Mud Near Stockton? Do This"
-description: "Stuck in mud on a levee road, a farm road or a soft shoulder? What to try first, when to stop, and whether you need a winch out or a full tow."
+description: "Stuck in mud on a levee road, a farm road or a soft shoulder? What to try first, when to stop, and how to tell if you need a winch out or a full tow."
 date: 2026-12-21
+category: "Breakdowns and Crashes"
 hero: "/img/blog/stuck-in-mud-steps.svg"
 heroAlt: "What to do when a car is stuck in mud: stop spinning the wheels and check how deep it is, try once by clearing the tires and adding grip, and call for a winch out if the car is sitting on its frame or near a ditch"
 services: ["winch-out", "emergency-towing", "flatbed-towing"]

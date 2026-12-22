@@ -2,6 +2,7 @@
 title: "Out of Gas Near Stockton: What to Do"
 description: "Out of gas on I-5, Highway 99 or the 205 commute? How to get off the road safely, what fuel delivery costs compared with a tow, and what to do if an EV runs flat."
 date: 2026-12-02
+category: "Roadside Help"
 hero: "/img/blog/out-of-gas-steps.svg"
 heroAlt: "Three steps when a car runs out of gas: coast off the road while the car still rolls, stay in the car with the hazards on, and call for fuel delivery for gas or diesel or a flatbed tow for an electric car"
 services: ["fuel-delivery", "emergency-towing", "flatbed-towing"]

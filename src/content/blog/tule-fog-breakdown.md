@@ -2,6 +2,7 @@
 title: "Breaking Down in Tule Fog on I-5 or 99"
 description: "What to do if your car quits in tule fog on I-5 or Highway 99 near Stockton: where to stop, whether to stay in the car, and when to call 911."
 date: 2026-10-08
+category: "Breakdowns and Crashes"
 hero: "/img/blog/tule-fog-shoulder.svg"
 heroAlt: "A car pulled fully off a freeway onto the shoulder in dense tule fog with its lights on, while tail lights fade into the fog in the travel lanes"
 ---

@@ -2,6 +2,7 @@
 title: "Car Won't Start in Stockton? Check This"
 description: "Car won't start, just clicks or cranks without firing? A quick checklist to find the cause, what you can fix yourself, and when you need a jump or a tow."
 date: 2026-10-20
+category: "Roadside Help"
 hero: "/img/blog/wont-start-driveway.svg"
 heroAlt: "A car parked in a Stockton driveway at dawn with its hood up and dashboard lights glowing, while a roadside truck with amber lights pulls up to help"
 services: ["jump-start", "lockout-service", "emergency-towing"]

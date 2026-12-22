@@ -21,6 +21,9 @@ and hand-authored SVG diagrams in `public/img/`.
 - Description at most 155 characters.
 - Every post gets an SVG diagram in `public/img/`, embedded with descriptive
   alt text, in the same style as the other diagrams.
+- Every post needs a `category` from `src/data/blog.ts` and a thumbnail: add a
+  crop to `scripts/blog-thumbs.mjs` and run it. The newest post is featured at
+  the top of the blog page. "Most Read" is a hand-kept list in `src/data/blog.ts`.
 
 ## Line breaks
 
